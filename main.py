@@ -1,21 +1,22 @@
 """Save the Burnt Rice: a three-step kitchen rescue.
 
-Writes exactly three short steps (280 characters) to /output/entry.txt.
-The steps stop the scorch spreading, lift only the pale top layer clear
-of the char, vent smoky steam without adding water (so the grains stay
-separate, not mushy), then use a slice of bread under a cover to absorb
-the remaining burnt smell.
+Writes exactly three short steps (under 280 characters) to
+/output/entry.txt. A damp towel under the pot halts the scorching;
+only the white top rice is spooned clear, stopping before the tan
+grains. Spreading and fork-fluffing vents the steam with no added
+water, so grains stay separate, and bread under a cover draws out
+the last of the burnt smell.
 """
 
 import os
 
 ENTRY = (
-    "1. Off heat; don't stir or scrape. Spoon only pale top rice into a "
-    "clean bowl, leaving a buffer above the char.\n"
-    "2. Spread wide, fork-fluff gently, pick out brown grains; vent steam "
-    "2 min, add no water.\n"
-    "3. Lay bread on top, cover 5 min to absorb burnt smell; discard, "
-    "fluff, serve."
+    "1. Off heat onto a damp towel; never stir. Spoon white top rice "
+    "into a wide bowl, stopping before tan grains.\n"
+    "2. Spread, fork-fluff gently; vent steam 2 min, flick out dark "
+    "bits, add no water.\n"
+    "3. Lay bread on top, cover 5 min to drink in burnt smell; "
+    "discard, fluff, serve."
 )
 
 
