@@ -13,9 +13,9 @@ import os
 ENTRY = (
     "1. Off heat onto a damp towel; never stir. Spoon white top rice "
     "into a wide bowl, stopping before tan grains.\n"
-    "2. Spread, fork-fluff gently; vent steam 2 min, flick out dark "
-    "bits, add no water.\n"
-    "3. Lay bread on top, cover 5 min to drink in burnt smell; "
+    "2. Spread, fork-fluff gently; vent smoky steam 2 min, flick out "
+    "dark bits, add no water.\n"
+    "3. Lay bread on top, cover 5 min to soak up burnt smell; "
     "discard, fluff, serve."
 )
 
